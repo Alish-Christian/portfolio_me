@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 580">
+  <rect width="520" height="580" fill="#242420"/>
+  <path d="M0 430 170 260l94 92 94-124 162 150v202H0z" fill="#30302a"/>
+  <circle cx="258" cy="210" r="91" fill="#d9a77e"/>
+  <path d="M166 204c1-90 42-132 98-132 59 0 96 49 91 127-24-20-42-43-54-72-32 31-76 51-135 57z" fill="#252421"/>
+  <path d="M112 540c8-117 66-191 146-191s140 74 148 191z" fill="#214f88"/>
+  <path d="m259 375 19 39-20 45-19-45z" fill="#ffc83d"/>
+  <path d="M92 495h336v45H92z" fill="#bf4138" opacity=".8"/>
+  <text x="260" y="562" fill="#d5d0c3" font-family="monospace" font-size="11" letter-spacing="1" text-anchor="middle">REPLACE WITH /assets/img/profile.webp</text>
+</svg>
