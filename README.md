@@ -72,7 +72,7 @@ Follow these steps to run the project locally.
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repository-url>
+git clone <https://github.com/Alish-Christian/portfolio_me.git>
 ```
 
 ### 2. Navigate to the Project Directory
